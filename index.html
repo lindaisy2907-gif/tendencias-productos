@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tendencias Productos</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#eceef2);--soft:light-dark(#555c69,#a9b0bd);--line:light-dark(#d9dce2,#2c323d);--blue:light-dark(#0b4f8a,#7db8ec);--red:light-dark(#c1121f,#ff7b84)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Georgia,serif}
+.band{padding:clamp(28px,5vw,60px) max(5vw,16px)}
+.band+.band{padding-top:0}
+.in{max-width:1080px;margin:auto}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 16px}
+h2{font-size:26px;line-height:1.2;margin:0 0 18px}
+p{margin:0 0 12px;max-width:64ch}
+small{font-size:14px;color:var(--soft)}
+.top{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(28px,5vw,64px);align-items:center}
+.state{color:var(--red);font-weight:600}
+figure{margin:0;border-top:3px solid var(--ink);padding-top:14px}
+figcaption{font-weight:600;margin-bottom:12px}
+.row{display:grid;grid-template-columns:6em 1fr 5.5em;gap:12px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.bar{height:14px;background:var(--blue)}
+.up .bar{background:var(--red)}
+.row span:last-child{text-align:right}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+.steps li{border-top:3px solid var(--blue);padding-top:12px}
+dt{font-weight:600}
+dl{margin:0 0 22px;border-top:3px solid var(--ink)}
+dl div{display:grid;grid-template-columns:11em 1fr;gap:6px 28px;padding:14px 0;border-bottom:1px solid var(--line)}
+dd{margin:0}
+@media(max-width:680px){.top,dl div{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="band"><div class="in top">
+<div>
+<h1>Tendencias Productos</h1>
+<p>Aplicación de uso interno que consulta cada semana las tendencias de búsqueda y los productos más vendidos de Mercado Libre Colombia, para analizar la demanda por categoría.</p>
+<p class="state">En desarrollo, pendiente de credenciales de la API.</p>
+</div>
+<figure>
+<figcaption>Semanas seguidas en tendencia</figcaption>
+<div class="row up"><span>Producto A</span><div class="bar" style="width:100%"></div><span>4 semanas</span></div>
+<div class="row"><span>Producto B</span><div class="bar" style="width:75%"></div><span>3 semanas</span></div>
+<div class="row"><span>Producto C</span><div class="bar" style="width:50%"></div><span>2 semanas</span></div>
+<div class="row"><span>Producto D</span><div class="bar" style="width:25%"></div><span>1 semana</span></div>
+<p style="margin-top:12px"><small>Ejemplo ilustrativo del resultado. No son datos reales.</small></p>
+</figure>
+</div></header>
+<section class="band"><div class="in">
+<h2>Cómo funciona</h2>
+<ol class="steps">
+<li><b>Consulta.</b> Una vez por semana lee las tendencias y los más vendidos por categoría mediante la API oficial.</li>
+<li><b>Guarda.</b> Registra la fecha, la categoría y la posición en una hoja de cálculo privada.</li>
+<li><b>Compara.</b> El historial permite ver qué productos suben o se mantienen de una semana a otra.</li>
+</ol>
+</div></section>
+<section class="band"><div class="in">
+<h2>Permisos y datos</h2>
+<dl>
+<div><dt>Usuarios</dt><dd>Únicamente el titular de la cuenta. No está disponible para terceros.</dd></div>
+<div><dt>Permisos</dt><dd>Lectura y acceso sin conexión, para la actualización semanal. No publica, modifica ni elimina información.</dd></div>
+<div><dt>Datos personales</dt><dd>No recopila datos de compradores ni de vendedores.</dd></div>
+<div><dt>Tecnología</dt><dd>Google Sheets y Google Apps Script.</dd></div>
+</dl>
+<p><small>Proyecto independiente, sin afiliación con Mercado Libre.</small></p>
+</div></section>
+</body>
+</html>
