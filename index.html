@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <title>Tendencias Productos</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1217);--ink:light-dark(#10131a,#eceef2);--soft:light-dark(#555c69,#a9b0bd);--line:light-dark(#d9dce2,#2c323d);--blue:light-dark(#0b4f8a,#7db8ec);--red:light-dark(#c1121f,#ff7b84)}
 *{box-sizing:border-box;min-width:0}
@@ -11,6 +12,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Georgia,serif
 .band{padding:clamp(28px,5vw,60px) max(5vw,16px)}
 .band+.band{padding-top:0}
 .in{max-width:1080px;margin:auto}
+.logo{display:block;width:168px;height:168px;border-radius:28px;margin:0 0 24px}
 h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 16px}
 h2{font-size:26px;line-height:1.2;margin:0 0 18px}
 p{margin:0 0 12px;max-width:64ch}
@@ -35,6 +37,21 @@ dd{margin:0}
 <body>
 <header class="band"><div class="in top">
 <div>
+<svg class="logo" viewBox="0 0 512 512" role="img" aria-label="Logo de Tendencias Productos">
+<defs>
+<linearGradient id="b" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#061a3a"/><stop offset="1" stop-color="#0a4fd0"/></linearGradient>
+<linearGradient id="l" gradientUnits="userSpaceOnUse" x1="50" y1="256" x2="446" y2="76"><stop offset="0" stop-color="#19c8ff"/><stop offset="1" stop-color="#5dffc3"/></linearGradient>
+</defs>
+<rect width="512" height="512" fill="url(#b)"/>
+<g transform="translate(4,18)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M100 168V300Q100 335 128 335" stroke="#fff" stroke-width="34"/>
+<path d="M50 256L100 222L178 238L262 166L318 190L440 82M382 76H446V140" stroke="url(#l)" stroke-width="28"/>
+<g font-family="Sora,Arial,sans-serif">
+<text x="158" y="352" textLength="318" font-size="64" font-weight="800" fill="#fff">endencias</text>
+<text x="176" y="410" textLength="300" font-size="38" font-weight="600" fill="#5dffc3">PRODUCTOS</text>
+</g>
+</g>
+</svg>
 <h1>Tendencias Productos</h1>
 <p>Aplicación de uso interno que consulta cada semana las tendencias de búsqueda y los productos más vendidos de Mercado Libre Colombia, para analizar la demanda por categoría.</p>
 <p class="state">En desarrollo, pendiente de credenciales de la API.</p>
